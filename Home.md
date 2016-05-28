@@ -11,6 +11,7 @@ provided. It will be supplied with examples of use.
 | HarkLib.Parsers.dll | [[Document|NoLink]] |
 |  | [[HTML|NoLink]] |
 | HarkLib.Security.dll | [[AES|NoLink]] |
+|  | [[RSA|NoLink]] |
 |  | [[SecureConsole|NoLink]] |
 |  | [[SecurePassword|NoLink]] |
 | HarkLib.Core.dll | [[FileCache|NoLink]] |
