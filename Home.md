@@ -1,4 +1,24 @@
 # Welcome to the HarkLib wiki!
 
 You can find here a little documentation of the libraries
-provided with examples.
+provided. It will be supplied with examples of use.
+
+## List of documents by Library
+
+| Library | Document |
+| --- | --- |
+| HarkLib.Parsers.Generic.dll | [[Delimiter Regular Expression (drex)|Delimiter-Regular-Expression-(drex)]] |
+| HarkLib.Parsers.dll | [[Document|NoLink]] |
+|  | [[HTML|NoLink]] |
+| HarkLib.Security.dll | [[AES|NoLink]] |
+|  | [[SecureConsole|NoLink]] |
+|  | [[SecurePassword|NoLink]] |
+| HarkLib.Core.dll | [[FileCache|NoLink]] |
+|  | [[FileSettings|NoLink]] |
+|  | [[UIDManager|NoLink]] |
+|  | [[Exceptions|NoLink]] |
+|  | [[Extensions|NoLink]] |
+| HarkLib.Net.dll | [[XML|NoLink]] |
+|  | [[Resolver|NoLink]] |
+|  | [[GhostMail|NoLink]] |
+|  | [[WebResource|NoLink]] |
