@@ -21,5 +21,5 @@ provided. It will be supplied with examples of use.
 |  | [[Exceptions|NoLink]] |
 |  | [[Extensions|NoLink]] |
 | HarkLib.Net.dll | [[Resolver|NoLink]] |
-|  | [[GhostMail|NoLink]] |
-|  | [[WebResource|NoLink]] |
+|  | [[GhostMail|Ghost-Mail]] |
+|  | [[WebResource|Web-Resource]] |
