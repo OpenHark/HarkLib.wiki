@@ -7,7 +7,6 @@
 
 - [Description](#description)
 - [Structure](#structure)
-  - [Constructor(s)](#constructors)
   - [Propertie(s)](#properties)
   - [Method(s)](#methods)
 - [Usage](#usage)
