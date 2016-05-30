@@ -1,4 +1,4 @@
-# Web Resource
+# IWebResource
 
 * **Namespace :** HarkLib.Net
 * **File :** HarkLib.Net.dll
