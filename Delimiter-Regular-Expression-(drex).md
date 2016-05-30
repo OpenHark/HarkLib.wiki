@@ -7,8 +7,8 @@
 
 - [Description](#description)
 - [Parsing](#parsing)
-- [Description](#description)
-- [Description](#description)
+- [Results](#results)
+- [Types](#types)
 
 ## Description
 
@@ -81,7 +81,7 @@ You can find a short description for operations here :
 | `[Name=Content here]` | Add an entry called `Name` with a value equals to `Content here`. |
 | `[<Name>]` | Add an empty list entry called `Name`. |
 
-#### <a name="usages-drex-types"></a>Types
+## Types
 
 You can specify the type of a content :
 
@@ -110,7 +110,7 @@ The handled types are the following :
 | `sm/` | Stream | MemoryStream | Wrap or encode + wrap |
 | `xbi/` | Hexadecimal BigInteger | BigInteger | Parse |
 
-#### <a name="usages-drex-results"></a>Results
+## Results
 
 **ParserResult** provides an easy way to browse into matched groups.
 You can find some examples below :
