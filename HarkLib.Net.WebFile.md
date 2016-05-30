@@ -14,7 +14,7 @@
 
 ## Description
 
-Class for web directories.
+Class for web files.
 
 ## Structure
 
